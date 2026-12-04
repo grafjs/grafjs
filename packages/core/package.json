@@ -1,0 +1,11 @@
+{
+  "name": "@grafjs/core",
+  "version": "0.1.0",
+  "type": "module",
+  "optionalDependencies": {
+    "@resvg/resvg-js": "^2.6.0"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  }
+}

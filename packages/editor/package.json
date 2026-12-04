@@ -1,0 +1,13 @@
+{
+  "name": "@grafjs/editor",
+  "version": "0.1.0",
+  "type": "module",
+  "dependencies": {
+    "@grafjs/core": "0.1.0",
+    "@grafjs/viewer": "0.1.0"
+  },
+  "exports": {
+    ".": "./src/editor.js",
+    "./style.css": "./src/editor.css"
+  }
+}

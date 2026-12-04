@@ -1,0 +1,12 @@
+{
+  "name": "@grafjs/viewer",
+  "version": "0.1.0",
+  "type": "module",
+  "dependencies": {
+    "@grafjs/core": "0.1.0"
+  },
+  "exports": {
+    ".": "./src/viewer.js",
+    "./style.css": "./src/viewer.css"
+  }
+}
